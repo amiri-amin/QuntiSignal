@@ -1,0 +1,37 @@
+QuntiSignal
+Copyright (c) 2024 Amin Amiri
+
+This product includes software developed by third parties. The original
+contributions in this repository (including the FusionQuantizerAmin quantizer,
+the training pipeline, the custom audio dataset, and the Hilbert-transform /
+attention-based signal modifications) are authored by Amin Amiri and released
+under the MIT License (see LICENSE).
+
+The project is built upon and redistributes portions of the following
+open-source works, which remain under their original licenses and copyrights:
+
+1. EnCodec — High Fidelity Neural Audio Compression
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+   License: MIT
+   https://github.com/facebookresearch/encodec
+   Files marked "Copyright (c) Meta Platforms, Inc. and affiliates." derive from
+   this work. Some quantization code (core_vq.py, vq.py) additionally derives
+   from lucidrains/vector-quantize-pytorch (MIT).
+
+2. MelGAN (audio_to_mel.py)
+   Copyright (c) Descript, Inc. and the MelGAN authors.
+   License: MIT
+   https://github.com/descriptinc/melgan-neurips
+
+3. Groove Evaluation Distance — ged.py
+   Copyright 2022 The Google Research Authors.
+   License: Apache License 2.0
+   https://github.com/magenta/magenta
+   A copy of the Apache 2.0 license header is retained at the top of ged.py.
+
+Datasets:
+   Expanded Groove MIDI Dataset (e-gmd)
+   https://magenta.tensorflow.org/datasets/e-gmd
+
+Please retain this NOTICE file and the per-file copyright headers in any
+redistribution, as required by the licenses above.

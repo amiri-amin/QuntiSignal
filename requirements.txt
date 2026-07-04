@@ -1,0 +1,15 @@
+# Core deep-learning stack
+torch
+torchaudio
+
+# Audio / signal processing
+librosa
+soundfile
+
+# Numerics & data
+numpy
+pandas
+einops
+
+# ged.py (Groove Evaluation Distance) uses TensorFlow
+tensorflow
